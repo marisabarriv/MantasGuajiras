@@ -270,7 +270,7 @@
 								<path>
 									<groupId>org.mapstruct</groupId>
 									<artifactId>mapstruct-processor</artifactId>
-									<version>1.6.3</version>
+									<version>1.7.0</version>
 								</path>
 							</annotationProcessorPaths>
 						</configuration>
@@ -291,7 +291,7 @@
 								<path>
 									<groupId>org.mapstruct</groupId>
 									<artifactId>mapstruct-processor</artifactId>
-									<version>1.6.3</version>
+									<version>1.7.0</version>
 								</path>
 							</annotationProcessorPaths>
 						</configuration>
